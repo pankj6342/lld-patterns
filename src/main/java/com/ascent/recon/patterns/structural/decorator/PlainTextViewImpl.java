@@ -1,4 +1,4 @@
-package com.ascent.recon.decorator;
+package com.ascent.recon.patterns.structural.decorator;
 
 public class PlainTextViewImpl implements TextView{
 	@Override

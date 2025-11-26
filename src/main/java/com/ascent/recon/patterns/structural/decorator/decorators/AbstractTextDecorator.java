@@ -1,6 +1,6 @@
-package com.ascent.recon.decorator.decorators;
+package com.ascent.recon.patterns.structural.decorator.decorators;
 
-import com.ascent.recon.decorator.TextView;
+import com.ascent.recon.patterns.structural.decorator.TextView;
 
 public abstract class AbstractTextDecorator implements TextView {
 	protected final TextView textView;

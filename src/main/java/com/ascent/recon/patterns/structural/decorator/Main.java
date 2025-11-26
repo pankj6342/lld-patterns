@@ -1,9 +1,9 @@
-package com.ascent.recon.decorator;
+package com.ascent.recon.patterns.structural.decorator;
 
-import com.ascent.recon.decorator.decorators.impl.BoldTextDecorator;
-import com.ascent.recon.decorator.decorators.impl.ItalicTextDecorator;
+import com.ascent.recon.patterns.structural.decorator.decorators.impl.BoldTextDecorator;
+import com.ascent.recon.patterns.structural.decorator.decorators.impl.ItalicTextDecorator;
 
-public class DecoratorMain {
+public class Main {
 	public static void main(String[] args) {
 		String text = "Hello, World!";
 		TextView plainTextView = new PlainTextViewImpl();

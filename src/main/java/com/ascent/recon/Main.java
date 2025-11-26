@@ -1,9 +1,9 @@
 package com.ascent.recon;
 
-import com.ascent.recon.decorator.PlainTextViewImpl;
-import com.ascent.recon.decorator.TextView;
-import com.ascent.recon.decorator.decorators.impl.BoldTextDecorator;
-import com.ascent.recon.decorator.decorators.impl.ItalicTextDecorator;
+import com.ascent.recon.patterns.structural.decorator.PlainTextViewImpl;
+import com.ascent.recon.patterns.structural.decorator.TextView;
+import com.ascent.recon.patterns.structural.decorator.decorators.impl.BoldTextDecorator;
+import com.ascent.recon.patterns.structural.decorator.decorators.impl.ItalicTextDecorator;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.

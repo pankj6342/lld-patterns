@@ -1,7 +1,7 @@
-package com.ascent.recon.decorator.decorators.impl;
+package com.ascent.recon.patterns.structural.decorator.decorators.impl;
 
-import com.ascent.recon.decorator.TextView;
-import com.ascent.recon.decorator.decorators.AbstractTextDecorator;
+import com.ascent.recon.patterns.structural.decorator.TextView;
+import com.ascent.recon.patterns.structural.decorator.decorators.AbstractTextDecorator;
 
 public class ItalicTextDecorator extends AbstractTextDecorator {
 	public ItalicTextDecorator(TextView textView) {
