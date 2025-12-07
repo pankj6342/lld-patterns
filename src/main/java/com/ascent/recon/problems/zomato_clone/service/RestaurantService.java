@@ -9,7 +9,7 @@ import com.ascent.recon.problems.zomato_clone.entities.MenuItem;
 import com.ascent.recon.problems.zomato_clone.entities.Restaurant;
 import com.ascent.recon.problems.zomato_clone.enums.FoodPreference;
 import com.ascent.recon.problems.zomato_clone.enums.ItemCategory;
-import com.ascent.recon.problems.zomato_clone.utils.SearchFilter;
+import com.ascent.recon.problems.zomato_clone.dto.searchfilter.SearchFilter;
 
 public class RestaurantService {
 	List<Restaurant> restaurantList = new ArrayList<>();
@@ -28,7 +28,7 @@ public class RestaurantService {
 
 	public List<MenuItem> getAllMenuItemsBy(Long restaurantId, ItemCategory category, FoodPreference preference) {
 		Restaurant restaurant = restaurantList.stream()
-			.filter(r -> r.getId() ==restaurantId)
+			.filter(r -> r.getId() == restaurantId)
 			.findFirst()
 			.orElse(null);
 

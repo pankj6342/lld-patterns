@@ -1,4 +1,4 @@
-package com.ascent.recon.problems.zomato_clone.utils;
+package com.ascent.recon.problems.zomato_clone.dto.searchfilter;
 
 import lombok.Builder;
 import lombok.Data;

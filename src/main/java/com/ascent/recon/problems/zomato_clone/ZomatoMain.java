@@ -1,13 +1,10 @@
 package com.ascent.recon.problems.zomato_clone;
 
 import java.math.BigDecimal;
-import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.UUID;
 
-import lombok.AllArgsConstructor;
 import lombok.RequiredArgsConstructor;
 
 import com.ascent.recon.problems.zomato_clone.entities.MenuItem;
@@ -22,7 +19,7 @@ import com.ascent.recon.problems.zomato_clone.service.OrderService;
 import com.ascent.recon.problems.zomato_clone.service.PaymentService;
 import com.ascent.recon.problems.zomato_clone.service.RestaurantService;
 import com.ascent.recon.problems.zomato_clone.service.UserService;
-import com.ascent.recon.problems.zomato_clone.utils.SearchFilter;
+import com.ascent.recon.problems.zomato_clone.dto.searchfilter.SearchFilter;
 
 @RequiredArgsConstructor
 public class ZomatoMain {
