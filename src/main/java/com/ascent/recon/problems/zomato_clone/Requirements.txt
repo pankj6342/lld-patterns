@@ -1,0 +1,9 @@
+Functional Requirements:
+1. User can search for restaurants based on their location.
+2. User can add items to cart
+3. User can check out by making payment.
+4. User should be notified once order is placed successfully.
+
+Non-Functional Requirements:
+Each part of the system should be scalable & modifiable.
+
