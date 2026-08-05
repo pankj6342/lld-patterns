@@ -29,7 +29,7 @@ Ticket owns: a customer-facing confirmation code/QR payload, its own validity wi
 ```mermaid
 erDiagram
     RESERVATION ||--o| TICKET : "issued for"
-    TICKET ..o| ALLOCATION : "references (may be null pre-allocation)"
+    TICKET ||..o| ALLOCATION : "references (may be null pre-allocation)"
 ```
 
 ## Model / Design

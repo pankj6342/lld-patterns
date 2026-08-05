@@ -34,8 +34,8 @@ Reservation is responsible for: holding customer intent and its line items; enfo
 erDiagram
     RESERVATION ||--o{ RESERVATION_ITEM : owns
     RESERVATION }o--|| CUSTOMER : "made by"
-    RESERVATION ..o| ALLOCATION : "references (nullable)"
-    RESERVATION ..o| INVOICE : "references (nullable)"
+    RESERVATION ||..o| ALLOCATION : "references (nullable)"
+    RESERVATION ||..o| INVOICE : "references (nullable)"
 ```
 
 The dashed relationships to `ALLOCATION` and `INVOICE` are deliberately weak (reference, not ownership) per [Chapter 1](../01-entities-aggregates-relationships/README.md).
