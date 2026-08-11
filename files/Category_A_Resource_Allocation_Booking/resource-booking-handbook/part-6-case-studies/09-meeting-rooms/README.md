@@ -75,10 +75,11 @@ sequenceDiagram
     participant Res as Reservation Service
     participant Alloc as Allocations
 
-    User->>Res: cancel just the Jun 15 occurrence
-    Res->>Alloc: UPDATE status='CANCELLED' WHERE id = (Jun 15 allocation only)
-    Note over Alloc: other occurrences (Jun 1, Jun 8, ...) unaffected
-    Res-->>User: that one occurrence freed; series continues
+    User->>Res: Cancel Jun 15 occurrence
+    Res->>Alloc: Cancel only Jun 15 allocation
+    Note right of Alloc: UPDATE status = 'CANCELLED'<br/>WHERE allocation_id = Jun 15
+    Note over Alloc: Jun 1, Jun 8, etc. remain unaffected
+    Res-->>User: Jun 15 freed; series continues
 ```
 
 ## API
