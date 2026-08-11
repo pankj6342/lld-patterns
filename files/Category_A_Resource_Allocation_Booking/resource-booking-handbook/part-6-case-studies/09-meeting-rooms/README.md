@@ -79,7 +79,7 @@ sequenceDiagram
     Res->>Alloc: Cancel only Jun 15 allocation
     Note right of Alloc: UPDATE status = 'CANCELLED'<br/>WHERE allocation_id = Jun 15
     Note over Alloc: Jun 1, Jun 8, etc. remain unaffected
-    Res-->>User: Jun 15 freed; series continues
+    Res-->>User: Jun 15 freed, series continues
 ```
 
 ## API
